@@ -49,6 +49,8 @@
         <gitlab4j-api.version>6.3.0</gitlab4j-api.version>
         <notion-sdk-jvm.version>1.11.1</notion-sdk-jvm.version>
         <spring-ai.version>2.0.2</spring-ai.version>
+        <biojava.version>7.1.4</biojava.version>
+        <aws-sdk.version>2.29.29</aws-sdk.version>
     </properties>
 
     <dependencyManagement>
@@ -307,6 +309,51 @@
                 <version>${io.awspring.cloud.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>io.github.a-n-o-d-e-r</groupId>
+                <artifactId>springboot-starter-collection-biojava</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.a-n-o-d-e-r</groupId>
+                <artifactId>spring-boot-starter-biojava</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-core</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-alignment</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-structure</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-genome</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-modfinder</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.biojava</groupId>
+                <artifactId>biojava-protein-disorder</artifactId>
+                <version>${biojava.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>s3</artifactId>
+                <version>${aws-sdk.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

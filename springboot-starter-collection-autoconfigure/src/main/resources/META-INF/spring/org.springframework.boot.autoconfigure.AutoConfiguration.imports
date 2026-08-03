@@ -10,3 +10,4 @@ com.anode.autoconfiguration.gitlab.GitLabAutoConfiguration
 com.anode.autoconfiguration.notion.NotionAutoConfiguration
 com.anode.autoconfiguration.jira.JiraAutoConfiguration
 com.anode.autoconfiguration.confluence.ConfluenceAutoConfiguration
+com.anode.autoconfiguration.biojava.BioJavaAutoConfiguration
